@@ -1,0 +1,8 @@
+{
+  "name": "NaijaVote",
+  "description": "The official next-generation e-voting platform for Nigeria featuring secure PVC verification, biometric authentication, and localized polling booth mapping.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
